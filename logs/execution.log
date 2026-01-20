@@ -1,0 +1,10 @@
+[CollectorAgent] calling tool: search_web (Test funding news 2026)
+[CollectorAgent] calling tool: search_web (Test acquisitions mergers 2026)
+[CollectorAgent] Retry search with broader query
+[CollectorAgent] calling tool: search_web
+[CollectorAgent] calling tool: search_web (Test funding news 2026)
+[CollectorAgent] calling tool: search_web (Test acquisitions mergers 2026)
+[CollectorAgent] Retry search with broader query
+[CollectorAgent] calling tool: search_web
+[ExtractorAgent] calling tool: dedupe_items
+[WriterAgent] calling tool: generate_market_report

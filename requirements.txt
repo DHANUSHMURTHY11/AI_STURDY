@@ -1,0 +1,12 @@
+langchain
+langchain-ollama
+langgraph
+mcp
+fastapi
+uvicorn
+trafilatura
+duckduckgo-search
+pydantic
+requests
+beautifulsoup4
+pytest
